@@ -12,9 +12,6 @@ Sub ListAllSheetNames()
     newWs.Name = "Sheet List"
     On Error GoTo 0
 
-    ' 3. Optional: add a header in row 1
-    'newWs.Cells(1, 1).Value = "Sheet Names"
-
     ' 4. List all sheet names, skipping the new list sheet itself
     i = 1
     For Each ws In ThisWorkbook.Worksheets
