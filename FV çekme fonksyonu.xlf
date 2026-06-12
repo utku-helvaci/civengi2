@@ -1,0 +1,8 @@
+=LET(
+   dataD, [ФВ_4350_16.05.2026.xlsb]Лист1!$D$5:$D$18938,
+   dataE, [ФВ_4350_16.05.2026.xlsb]Лист1!$E$5:$E$18938,
+   dataF, [ФВ_4350_16.05.2026.xlsb]Лист1!$F$5:$F$18938,
+   dataN, [ФВ_4350_16.05.2026.xlsb]Лист1!$N$5:$N$18938,
+   result, XLOOKUP(1, (dataD=D5)*(dataE=E5)*(dataF=F5), dataN, ""),
+   IF(result="", "F", result)
+)

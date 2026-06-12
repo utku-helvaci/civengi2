@@ -1,0 +1,24 @@
+=IFERROR(
+  TOCOL(
+    MAP(
+      Table1[Column1],
+      LAMBDA(
+        s,
+        XLOOKUP(
+          E17350,
+          INDIRECT(
+            "'[BL - Installation Report - 07.06 (version 2).xlsb]" & s & "'!G:G"
+          ),
+          INDIRECT(
+            "'[BL - Installation Report - 07.06 (version 2).xlsb]" & s & "'!R:R"
+          ),
+          NA(
+          )
+        )
+      )
+    ),
+    2
+  ),
+  "f"
+)
+

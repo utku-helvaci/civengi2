@@ -1,0 +1,195 @@
+=IFERROR(
+  XLOOKUP(
+    E5,'[BL - Installation Report - 07.06.2026.xlsx]7660-LB-01-1-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7660-LB-01-1-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7660-LB-01-1-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7660-LB-01-1-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7660-LB-01-1-KMD2 '!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7660-LB-01-1-KMD2 '!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD2'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD2'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD2 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD2 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD2'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD2'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD2 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-2-KMD2 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD3 '!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7661-ES-01-1-KMD3 '!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD2'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD2'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD2 '!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD2 '!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD2 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD2 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD3 '!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-1-KMD3 '!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD3'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD3'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD3 Настил '!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-PB-01-2-KMD3 Настил '!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-SRP-01-1-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-SRP-01-1-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7662-SRP-01-1-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7662-SRP-01-1-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD2'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD2'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD2 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-1-KMD2 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-2 KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-2 KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-2 KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-2 KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-2 KMD2'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7663-LB-01-2 KMD2'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7664-LB-01-2 KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7664-LB-01-2 KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD1'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD1'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD1 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD1 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD2'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD2'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD2 Настил'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD2 Настил'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD3'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]7675-SRP-01-1-KMD3'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]9105-ES-21A'!$G:$G,
+  '[BL - Installation Report - 07.06.2026.xlsx]9105-ES-21A'!$R:$R),
+  IFERROR(
+  XLOOKUP(
+    E5,
+    '[BL - Installation Report - 07.06.2026.xlsx]9105-ES-21A Настил'!$G:$G,
+    '[BL - Installation Report - 07.06.2026.xlsx]9105-ES-21A Настил'!$R:$R
+),"F")))))))))))))))))))))))))))))))))))))))
